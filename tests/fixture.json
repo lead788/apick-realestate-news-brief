@@ -1,0 +1,40 @@
+{
+  "sampleKind": "lines",
+  "sampleFile": "sample.txt",
+  "sampleValues": [
+    "서울 아파트"
+  ],
+  "sampleOptions": {},
+  "mock": {
+    "/rest/realestate_news": {
+      "success": true,
+      "title": "서울 아파트 거래 동향",
+      "markdown": "# 서울 아파트 거래 동향\n\n거래량이 전월 대비 늘었다.",
+      "metadata": {
+        "description": "뉴스 요약",
+        "lang": "ko"
+      },
+      "cost": 20
+    }
+  },
+  "expect": {
+    "제목": "서울 아파트 거래 동향"
+  },
+  "expectedRows": [
+    {
+      "입력값": "서울 아파트",
+      "제목": "서울 아파트 거래 동향",
+      "글자 수": 31,
+      "미리보기": "# 서울 아파트 거래 동향 거래량이 전월 대비 늘었다.",
+      "저장 파일": "out\\realestate-news-brief_서울_아파트.md",
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/realestate_news"
+  ],
+  "expectedFirstParams": {
+    "keyword": "서울 아파트",
+    "limit": "5"
+  }
+}
