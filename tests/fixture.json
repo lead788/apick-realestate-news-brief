@@ -7,26 +7,31 @@
   "sampleOptions": {},
   "mock": {
     "/rest/realestate_news": {
-      "success": true,
-      "title": "서울 아파트 거래 동향",
-      "markdown": "# 서울 아파트 거래 동향\n\n거래량이 전월 대비 늘었다.",
-      "metadata": {
-        "description": "뉴스 요약",
-        "lang": "ko"
-      },
+      "items": [
+        {
+          "title": "서울 아파트 거래 동향",
+          "url": "https://news.example.com/1",
+          "summary": "거래량이 전월 대비 늘었다.",
+          "published_at": "Fri, 11 Dec 2026 23:17:00 GMT",
+          "source": "예시일보",
+          "category": ""
+        }
+      ],
+      "total": 1,
       "cost": 20
     }
   },
   "expect": {
-    "제목": "서울 아파트 거래 동향"
+    "제목": "서울 아파트 거래 동향",
+    "언론사": "예시일보"
   },
   "expectedRows": [
     {
       "입력값": "서울 아파트",
       "제목": "서울 아파트 거래 동향",
-      "글자 수": 31,
-      "미리보기": "# 서울 아파트 거래 동향 거래량이 전월 대비 늘었다.",
-      "저장 파일": "out\\realestate-news-brief_서울_아파트.md",
+      "언론사": "예시일보",
+      "발행": "Fri, 11 Dec 2026…",
+      "링크": "https://news.example.com/1",
       "처리상태": "완료"
     }
   ],

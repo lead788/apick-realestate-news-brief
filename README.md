@@ -1,6 +1,6 @@
 # apick-realestate-news-brief
 
-키워드별 부동산 뉴스를 모아 마크다운 파일로 저장하고 제목·글자 수를 목록으로 만듭니다.
+키워드별 부동산 뉴스 헤드라인(제목·언론사·발행일·링크)을 표로 모아 아침 브리핑에 씁니다.
 
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) ![python](https://img.shields.io/badge/python-3.9%2B-3776ab) [![APICK](https://img.shields.io/badge/API-apick.app-0a7cff)](https://apick.app)
 
@@ -8,8 +8,8 @@
 
 ## 하는 일
 
-- 키워드별 뉴스 본문을 .md 로 저장
-- 제목·글자 수·미리보기 목록
+- 키워드별 최신 기사 목록
+- 제목·언론사·발행일·링크 표
 - 아침 브리핑 자동화
 
 ## 설치
@@ -49,11 +49,11 @@ python realestate-news-brief.py examples/sample.txt --out result.csv
 
 아래는 모의 응답으로 만든 예시입니다(값은 가상입니다).
 
-| 입력값 | 제목 | 글자 수 | 미리보기 | 저장 파일 | 처리상태 |
+| 입력값 | 제목 | 언론사 | 발행 | 링크 | 처리상태 |
 | --- | --- | --- | --- | --- | --- |
-| 서울 아파트 | 서울 아파트 거래 동향 | 31 | # 서울 아파트 거래 동향 거래량이 전월 대비 늘었다. | out\realestate-news-brief_서울_아파트.md | 완료 |
+| 서울 아파트 | 서울 아파트 거래 동향 | 예시일보 | Fri, 11 Dec 2026… | https://news.example.com/1 | 완료 |
 
-결과 열: `입력값`, `제목`, `글자 수`, `미리보기`, `저장 파일`, `처리상태`
+결과 열: `입력값`, `제목`, `언론사`, `발행`, `링크`, `처리상태`
 
 ## 호출하는 API
 
